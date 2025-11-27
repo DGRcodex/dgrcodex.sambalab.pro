@@ -1,13 +1,13 @@
 // components/brand/brandTokens.ts
 export const brand = {
-  pageBg: "bg-[#FFF7F2]", // fondo general crema
-  headerBg: "bg-[#FFE3DA]", // barra superior suave
-  cardBg: "bg-white", // tarjetas blancas
-  cardAltBg: "bg-[#FFF0E5]", // fondo alterno muy suave
-  borderSoft: "border-[#E6D7CF]",
-  textMain: "text-[#1F2933]",
-  textMuted: "text-[#7A6A63]",
-  textSoft: "text-[#A0897D]",
-  accent: "text-[#E86F52]", // salmón / coral
-  accentBg: "bg-[#E86F52]",
+  pageBg: "bg-background", // fondo general
+  headerBg: "bg-background/80", // barra superior suave
+  cardBg: "bg-card-background", // tarjetas
+  cardAltBg: "bg-secondary/10", // fondo alterno muy suave
+  borderSoft: "border-card-border",
+  textMain: "text-foreground",
+  textMuted: "text-foreground/70",
+  textSoft: "text-foreground/50",
+  accent: "text-primary", // color principal
+  accentBg: "bg-primary",
 };

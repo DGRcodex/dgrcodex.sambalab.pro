@@ -5,7 +5,7 @@ export default function Value() {
   return (
     <section className="mb-12">
       <div className="mb-4 text-center">
-        <h2 className="font-heading text-xl font-semibold text-[#231F20]">
+        <h2 className={`font-heading text-xl font-semibold ${brand.textMain}`}>
           Lo que hago
         </h2>
         <p className={`mt-1 text-sm ${brand.textSoft}`}>
@@ -17,7 +17,7 @@ export default function Value() {
         <div
           className={`rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-4`}
         >
-          <h3 className="mb-2 text-xs font-semibold text-[#231F20]">
+          <h3 className={`mb-2 text-xs font-semibold ${brand.textMain}`}>
             IA & Python
           </h3>
           <p className={`mb-2 text-[11px] ${brand.textMuted}`}>
@@ -32,7 +32,7 @@ export default function Value() {
         <div
           className={`rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-4`}
         >
-          <h3 className="mb-2 text-xs font-semibold text-[#231F20]">
+          <h3 className={`mb-2 text-xs font-semibold ${brand.textMain}`}>
             Plataformas & backend
           </h3>
           <p className={`mb-2 text-[11px] ${brand.textMuted}`}>
@@ -47,7 +47,7 @@ export default function Value() {
         <div
           className={`rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-4`}
         >
-          <h3 className="mb-2 text-xs font-semibold text-[#231F20]">
+          <h3 className={`mb-2 text-xs font-semibold ${brand.textMain}`}>
             Interfaces & contenido
           </h3>
           <p className={`mb-2 text-[11px] ${brand.textMuted}`}>

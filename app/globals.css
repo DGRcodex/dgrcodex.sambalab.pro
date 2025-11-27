@@ -1,22 +1,95 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Dynamic Font Variables - Default to Inter/DM Sans */
+  --font-heading-dynamic: var(--font-inter);
+  --font-body-dynamic: var(--font-dm-sans);
+
+  /* Default Theme (Palette 1 - Clean/Professional) */
+  --background: #FFFFFF;
+  --foreground: #1F2933;
+  --card-background: #FFFFFF;
+  --card-border: #E6D7CF;
+  --primary: #2472C2;
+  --secondary: #29C3F0;
+  --accent: #001031;
+  --gradient-start: #FFFFFF;
+  --gradient-end: #F0F4F8;
+}
+
+[data-theme='palette-1'] {
+  --background: #FFFFFF;
+  --foreground: #1F2933;
+  --card-background: #FFFFFF;
+  --card-border: #E6D7CF;
+  --primary: #2472C2;
+  --secondary: #29C3F0;
+  --accent: #001031;
+  --gradient-start: #FFFFFF;
+  --gradient-end: #F0F4F8;
+}
+
+[data-theme='palette-2'] {
+  /* Dark/Elegant */
+  --background: #0B1020;
+  --foreground: #2f5d99;
+  --card-background: #111827;
+  --card-border: #1E293B;
+  --primary: #c4c2b6;
+  --secondary: #512AA1;
+  --accent: #94A3B8;
+  --gradient-start: #0B1020;
+  --gradient-end: #1A202C;
+}
+
+[data-theme='palette-3'] {
+  /* Vibrant/Playful */
+  --background: #FFFBEB;
+  --foreground: #1F2933;
+  --card-background: #FFFFFF;
+  --card-border: #FDE68A;
+  --primary: #38BDF8;
+  --secondary: #FACC15;
+  --accent: #0B1020;
+  --gradient-start: #FFFBEB;
+  --gradient-end: #FEF3C7;
+}
+
+[data-theme='palette-4'] {
+  /* Soft/Pastel */
+  --background: #FDF2F8;
+  --foreground: #4A044E;
+  --card-background: #FFFFFF;
+  --card-border: #FBCFE8;
+  --primary: #DB2777;
+  --secondary: #22D3EE;
+  --accent: #831843;
+  --gradient-start: #FDF2F8;
+  --gradient-end: #FCE7F3;
+}
+
+[data-theme='palette-5'] {
+  /* High Contrast/Bold */
+  --background: #000000;
+  --foreground: #FFFFFF;
+  --card-background: #111111;
+  --card-border: #333333;
+  --primary: #3B82F6;
+  --secondary: #EAB308;
+  --accent: #9CA3AF;
+  --gradient-start: #000000;
+  --gradient-end: #111111;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-heading: var(--font-heading-dynamic);
+  --font-body: var(--font-body-dynamic);
 }
 
 body {

@@ -7,9 +7,9 @@ export default function About() {
       id="about"
       className={`mb-12 flex flex-col gap-6 rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-5 md:flex-row`}
     >
-      <div className="h-32 w-32 rounded-full bg-[#FFEDE3]" />
+      <div className={`h-32 w-32 rounded-full ${brand.cardAltBg}`} />
       <div className="flex-1 space-y-3">
-        <div className="font-heading text-lg font-semibold text-[#231F20]">
+        <div className={`font-heading text-lg font-semibold ${brand.textMain}`}>
           Sobre Daniel García Rojas (dgrcodex)
         </div>
         <p className={`text-[11px] ${brand.textMuted}`}>

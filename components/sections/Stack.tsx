@@ -22,20 +22,20 @@ export default function Stack() {
       id="stack"
       className={`mb-12 rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-5`}
     >
-      <div className="mb-3 font-heading text-lg font-semibold text-[#231F20]">
+      <div className={`mb-3 font-heading text-lg font-semibold ${brand.textMain}`}>
         Stack técnico
       </div>
       <div className="grid gap-4 md:grid-cols-3">
         {sections.map((section) => (
           <div key={section.title} className="space-y-2">
-            <div className="text-xs font-semibold text-[#231F20]">
+            <div className={`text-xs font-semibold ${brand.textMain}`}>
               {section.title}
             </div>
             <div className="flex flex-wrap gap-1">
               {section.items.map((item) => (
                 <span
                   key={item}
-                  className="rounded-full bg-[#FFF4EB] px-2 py-1 text-[10px] text-[#7A6A63]"
+                  className={`rounded-full ${brand.cardAltBg} px-2 py-1 text-[10px] ${brand.textMuted}`}
                 >
                   {item}
                 </span>

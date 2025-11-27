@@ -30,15 +30,15 @@ export default function Hero() {
       id="hero"
       className={`mb-12 rounded-2xl border ${brand.borderSoft} ${brand.cardBg} px-6 py-8`}
     >
-      <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#FFEDE3] px-3 py-1 text-xs text-[#9A5C4A]">
-        <span className="h-2 w-2 rounded-full bg-[#E86F52]" />
+      <div className={`mb-4 inline-flex items-center gap-2 rounded-full ${brand.cardAltBg} px-3 py-1 text-xs ${brand.accent}`}>
+        <span className={`h-2 w-2 rounded-full ${brand.accentBg}`} />
         Portafolio · Desarrollo web, Python y IA
       </div>
 
       <div className="flex flex-col gap-8 md:flex-row">
         {/* LEFT: intro copy + CTAs */}
         <div className="flex-1 space-y-4">
-          <h1 className="font-heading text-2xl font-semibold text-[#231F20] md:text-3xl">
+          <h1 className={`font-heading text-2xl font-semibold ${brand.textMain} md:text-3xl`}>
             Construyo plataformas digitales y flujos con IA para proyectos
             culturales, marcas pequeñas y equipos que necesitan algo más que
             una landing.
@@ -57,12 +57,12 @@ export default function Hero() {
             </a>
             <a
               href="#stack"
-              className="inline-flex items-center rounded-full bg-white px-4 py-2 text-[#444] hover:bg-[#FFF0E5]"
+              className={`inline-flex items-center rounded-full bg-transparent border ${brand.borderSoft} px-4 py-2 ${brand.textMain} hover:${brand.cardAltBg}`}
             >
               Ver stack técnico
             </a>
           </div>
-          <div className="mt-4 flex flex-wrap gap-2 text-[10px] text-[#6B5B55]">
+          <div className={`mt-4 flex flex-wrap gap-2 text-[10px] ${brand.textMuted}`}>
             {[
               "Python",
               "Django",
@@ -74,7 +74,7 @@ export default function Hero() {
             ].map((tag) => (
               <span
                 key={tag}
-                className="rounded-full bg-white px-2 py-1 text-[10px]"
+                className={`rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1 text-[10px]`}
               >
                 {tag}
               </span>
@@ -89,7 +89,7 @@ export default function Hero() {
           <div
             className={`mb-3 flex items-center justify-between text-[11px] ${brand.textSoft}`}
           >
-            <span className="font-medium text-[#231F20]">
+            <span className={`font-medium ${brand.textMain}`}>
               Proyectos destacados
             </span>
             <span>dgrcodex · 2023–2025</span>
@@ -102,7 +102,7 @@ export default function Hero() {
                 className={`flex items-start justify-between gap-3 rounded-lg border ${brand.borderSoft} ${brand.cardBg} p-3`}
               >
                 <div className="space-y-1">
-                  <div className="text-xs font-semibold text-[#231F20]">
+                  <div className={`text-xs font-semibold ${brand.textMain}`}>
                     {project.name}
                   </div>
                   <div className={`text-[11px] ${brand.textSoft}`}>
@@ -122,7 +122,7 @@ export default function Hero() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-full bg-[#FFF4EB] px-2 py-0.5 text-[10px] text-[#7A6A63]"
+                        className={`rounded-full ${brand.cardAltBg} px-2 py-0.5 text-[10px] ${brand.textMuted}`}
                       >
                         {tag}
                       </span>
@@ -137,7 +137,7 @@ export default function Hero() {
             className={`mt-3 flex items-center justify-between text-[11px] ${brand.textSoft}`}
           >
             <span>Ver todos los proyectos</span>
-            <span className="h-5 w-20 rounded bg-[#FFEDE3]" />
+            <span className={`h-5 w-20 rounded ${brand.cardAltBg}`} />
           </div>
         </div>
       </div>

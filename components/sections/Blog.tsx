@@ -27,12 +27,12 @@ export default function Blog() {
   return (
     <section id="blog" className="mb-12">
       <div className="mb-3 flex items-center justify-between">
-        <div className="font-heading text-lg font-semibold text-[#231F20]">
+        <div className={`font-heading text-lg font-semibold ${brand.textMain}`}>
           Blog
         </div>
         <Link
           href="https://blog.sambalab.pro"
-          className="text-[11px] text-[#8C7A72] hover:text-[#E86F52]"
+          className={`text-[11px] ${brand.textMuted} hover:${brand.accent}`}
         >
           blog.sambalab.pro
         </Link>
@@ -44,13 +44,13 @@ export default function Blog() {
             href={`https://blog.sambalab.pro/posts/${post.slug}`}
             className={`rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-4 hover:shadow-sm transition-shadow`}
           >
-            <div className="mb-1 text-[11px] text-[#8C7A72]">
+            <div className={`mb-1 text-[11px] ${brand.textMuted}`}>
               {post.date}
             </div>
-            <h3 className="mb-1 text-xs font-semibold text-[#231F20]">
+            <h3 className={`mb-1 text-xs font-semibold ${brand.textMain}`}>
               {post.title}
             </h3>
-            <div className="mb-2 inline-flex rounded-full bg-[#FFF4EB] px-2 py-0.5 text-[10px] text-[#7A6A63]">
+            <div className={`mb-2 inline-flex rounded-full ${brand.cardAltBg} px-2 py-0.5 text-[10px] ${brand.textMuted}`}>
               {post.tag}
             </div>
             <p className={`text-[11px] ${brand.textSoft}`}>

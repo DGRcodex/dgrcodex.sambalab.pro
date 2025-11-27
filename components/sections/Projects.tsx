@@ -90,38 +90,36 @@ export default function Projects() {
     <section id="projects" className="mb-12">
       <div className="mb-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="h-6 w-6 rounded-full bg-[#FFEDE3]" />
-          <div className="font-heading text-lg font-semibold text-[#231F20]">
+          <div className={`h-6 w-6 rounded-full ${brand.cardAltBg}`} />
+          <div className={`font-heading text-lg font-semibold ${brand.textMain}`}>
             {t(lang, "Proyectos seleccionados", "Selected projects")}
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <div className="hidden gap-2 text-[10px] text-[#8C7A72] md:flex">
-            <span className="rounded-full bg-white px-2 py-1">Todos</span>
-            <span className="rounded-full bg-white px-2 py-1">AI / LLM</span>
-            <span className="rounded-full bg-white px-2 py-1">Cloud</span>
-            <span className="rounded-full bg-white px-2 py-1">Web Apps</span>
+          <div className={`hidden gap-2 text-[10px] ${brand.textMuted} md:flex`}>
+            <span className={`rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1`}>Todos</span>
+            <span className={`rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1`}>AI / LLM</span>
+            <span className={`rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1`}>Cloud</span>
+            <span className={`rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1`}>Web Apps</span>
           </div>
-          <div className="inline-flex items-center rounded-full bg-white p-1 text-[10px]">
+          <div className={`inline-flex items-center rounded-full ${brand.cardBg} border ${brand.borderSoft} p-1 text-[10px]`}>
             <button
               type="button"
               onClick={() => setLang("es")}
-              className={`rounded-full px-2 py-0.5 ${
-                lang === "es"
+              className={`rounded-full px-2 py-0.5 ${lang === "es"
                   ? `${brand.accentBg} text-white font-semibold`
-                  : "text-[#8C7A72]"
-              }`}
+                  : brand.textMuted
+                }`}
             >
               ES
             </button>
             <button
               type="button"
               onClick={() => setLang("en")}
-              className={`rounded-full px-2 py-0.5 ${
-                lang === "en"
+              className={`rounded-full px-2 py-0.5 ${lang === "en"
                   ? `${brand.accentBg} text-white font-semibold`
-                  : "text-[#8C7A72]"
-              }`}
+                  : brand.textMuted
+                }`}
             >
               EN
             </button>
@@ -138,14 +136,14 @@ export default function Projects() {
             <div className="space-y-2">
               <div className="flex items-start justify-between gap-2">
                 <div>
-                  <div className="text-xs font-semibold text-[#231F20]">
+                  <div className={`text-xs font-semibold ${brand.textMain}`}>
                     {t(lang, project.titleEs, project.titleEn)}
                   </div>
                   <div className={`text-[11px] ${brand.textSoft}`}>
                     {t(lang, project.roleEs, project.roleEn)}
                   </div>
                 </div>
-                <span className="rounded-full bg-[#FFF4EB] px-2 py-0.5 text-[10px] text-[#7A6A63]">
+                <span className={`rounded-full ${brand.cardAltBg} px-2 py-0.5 text-[10px] ${brand.textMuted}`}>
                   {project.year}
                 </span>
               </div>
@@ -159,7 +157,7 @@ export default function Projects() {
                 {project.stack.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-full bg-[#FFF4EB] px-2 py-0.5 text-[10px] text-[#7A6A63]"
+                    className={`rounded-full ${brand.cardAltBg} px-2 py-0.5 text-[10px] ${brand.textMuted}`}
                   >
                     {tech}
                   </span>
@@ -173,7 +171,7 @@ export default function Projects() {
               >
                 {t(lang, "Ver caso", "Case study")}
               </span>
-              <span className="inline-flex items-center rounded-full bg-white px-2 py-1 text-[#7A6A63]">
+              <span className={`inline-flex items-center rounded-full ${brand.cardBg} border ${brand.borderSoft} px-2 py-1 ${brand.textMuted}`}>
                 {project.focus}
               </span>
             </div>

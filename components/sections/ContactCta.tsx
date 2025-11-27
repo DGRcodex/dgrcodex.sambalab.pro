@@ -7,7 +7,7 @@ export default function ContactCta() {
       id="contact"
       className={`mb-12 rounded-2xl border ${brand.borderSoft} ${brand.cardBg} p-5`}
     >
-      <div className="mb-2 font-heading text-lg font-semibold text-[#231F20]">
+      <div className={`mb-2 font-heading text-lg font-semibold ${brand.textMain}`}>
         Hablemos de tu proyecto
       </div>
       <p className={`mb-4 text-[11px] ${brand.textMuted}`}>
@@ -15,14 +15,14 @@ export default function ContactCta() {
         etc.) y te respondo con preguntas y posibles siguientes pasos.
       </p>
       <div className="flex flex-col gap-3 md:flex-row">
-        <div className="flex-1 space-y-2 text-[11px] text-[#8C7A72]">
-          <div className="h-8 w-full rounded bg-[#FFF4EB] px-3 py-2">
+        <div className={`flex-1 space-y-2 text-[11px] ${brand.textMuted}`}>
+          <div className={`h-8 w-full rounded ${brand.cardAltBg} px-3 py-2`}>
             Nombre / Organización
           </div>
-          <div className="h-8 w-full rounded bg-[#FFF4EB] px-3 py-2">
+          <div className={`h-8 w-full rounded ${brand.cardAltBg} px-3 py-2`}>
             Email
           </div>
-          <div className="h-16 w-full rounded bg-[#FFF4EB] px-3 py-2">
+          <div className={`h-16 w-full rounded ${brand.cardAltBg} px-3 py-2`}>
             Breve descripción de lo que necesitas
           </div>
           <div
@@ -31,7 +31,7 @@ export default function ContactCta() {
             Enviar
           </div>
         </div>
-        <div className="w-full max-w-xs space-y-2 text-[11px] text-[#7A6A63]">
+        <div className={`w-full max-w-xs space-y-2 text-[11px] ${brand.textMuted}`}>
           <div>
             Email: <span className="font-medium">dgr@sambalab.pro</span>
           </div>

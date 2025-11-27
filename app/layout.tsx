@@ -1,17 +1,8 @@
 // app/layout.tsx
 import "./globals.css";
 import type { ReactNode } from "react";
-import { Inter, Playfair_Display } from "next/font/google";
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-body",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-heading",
-});
+import { allFonts } from "@/app/fonts";
+import { CustomizationPanel } from "@/components/CustomizationPanel";
 
 export const metadata = {
   title: "dgrcodex · Portfolio",
@@ -19,12 +10,20 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  // Combine all font variables into a single string
+  const fontVariables = allFonts.map((font) => font.variable).join(" ");
+
   return (
-    <html lang="es">
+    <html lang="es" className={`${fontVariables} font-body`}>
       <body
-        className={`${inter.variable} ${playfair.variable} font-body bg-[#FFF7F2] text-[#1F2933]`}
+        className={`bg-background text-foreground transition-colors duration-300`}
+        style={{
+          backgroundImage: `linear-gradient(to bottom right, var(--gradient-start), var(--gradient-end))`,
+          minHeight: "100vh",
+        }}
       >
         {children}
+        <CustomizationPanel />
       </body>
     </html>
   );
